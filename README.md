@@ -91,6 +91,10 @@ This Starter (AI agent + Gmail + Google Sheets) is only one possible implementat
 
 > **Review notice:** this guide is design research, not legal advice. Singapore lawyer review, native English (Singapore) review, and a live Singapore free-account test remain open launch gates. Nothing here implies endorsement by the Police, ScamShield, MAS, PDPC, or any bank or government agency.
 
+## License
+
+Unless otherwise noted, source code and reference implementations are licensed under the [Apache License 2.0](https://github.com/sbc1103founder-cell/sbc1103-psd/blob/main/LICENSE). The SBC1103-PSD Agreement, specification, documentation, and templates are licensed under CC BY 4.0 (see [LICENSE-DOCS](LICENSE-DOCS)). These licenses do not grant rights to use the SBC1103-PSD name or logo, or to claim conformance with the SBC1103-PSD Agreement; see [TRADEMARK.md](TRADEMARK.md).
+
 ## Optional: the SBC1103 app
 
 The free **SBC1103 app** is an optional companion that walks you through setup in five short pages: fill in four fields once, review your choices, then send one complete setup packet to Muse — no copying between apps. It has no account of its own, collects no data, and keeps your entries only on your phone. Using the app is optional; this guide works without it.
