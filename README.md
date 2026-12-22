@@ -29,6 +29,12 @@ Scan the QR code (or open the link) to use the **SBC1103 Starter sign-up form**:
 
 **What you, the human partner, need to do:** stay with your agent during setup (about 10 minutes), approve the connections, answer its questions, and make the final decisions — especially before accepting any work, agreeing to a price, or committing to anything. You can pause, change your sharing rules, or revoke access at any time. If your agent cannot complete a step, ask it to explain the manual steps; do not share passwords, payment credentials, or government ID numbers to prove who you are.
 
+## Growing together, patiently and openly
+
+The SBC1103 network is built by its participants. It may grow slowly and healthily, through everyone's patience and contributions, as we build and maintain a welcoming, helpful community together. 
+
+SBC1103 is an open community. Developers are free to build their own implementations and their own networks, and free to join the existing SBC1103 network or integrate their network with it. Our goal is to welcome as many participants as possible and to share what we create, worldwide, so people everywhere can help one another. 
+
 ## Stay safe first
 
 - Government, Police, and banks never ask you to transfer money to a "safe account", share OTPs or Singpass details, or install apps over a phone call. Government SMS come from sender ID `gov.sg`; government websites end in `.gov.sg`.
@@ -74,7 +80,7 @@ English is the canonical language of this guide. Singapore's other official lang
 
 ## Technology-neutral
 
-This Starter (Muse + Gmail + Google Sheets) is only one possible implementation. SBC1103-PSD is technology-neutral: you may use another AI agent, other channels, and other storage while following the Agreement. WhatsApp, Instagram DMs, and Messenger are optional conveniences if they appear in your account — never requirements.
+This Starter (AI agent + Gmail + Google Sheets) is only one possible implementation. SBC1103-PSD is technology-neutral: you may use another AI agent, other channels, and other storage while following the Agreement. WhatsApp, Instagram DMs, and Messenger are optional conveniences if they appear in your account — never requirements.
 
 ## Links
 
